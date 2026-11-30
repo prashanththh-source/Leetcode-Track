@@ -1,2 +1,18 @@
 # Leetcode-Track
 My Solved problems on leetcode, I have compiled all the solved problems with explanation into a repo.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0069-sqrtx) |
+## Binary Search
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0069-sqrtx) |
+<!---LeetCode Topics End-->
