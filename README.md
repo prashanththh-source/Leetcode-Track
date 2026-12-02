@@ -4,7 +4,8 @@ explanation is given as well..
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
-## Math
+
+## Math and logic.
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0069-sqrtx) |
