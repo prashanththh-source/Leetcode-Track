@@ -4,7 +4,6 @@ explanation is given as well..
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
-
 ## Math and logic.
 |  |
 | ------- |
@@ -17,4 +16,16 @@ explanation is given as well..
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0069-sqrtx) |
+## Array
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0217-contains-duplicate) |
+## Hash Table
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0217-contains-duplicate) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
