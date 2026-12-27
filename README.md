@@ -26,11 +26,13 @@ explanation is given as well..
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0242-valid-anagram) |
 | [3842-toggle-light-bulbs](https://github.com/prashanththh-source/Leetcode-Track/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0242-valid-anagram) |
 | [3842-toggle-light-bulbs](https://github.com/prashanththh-source/Leetcode-Track/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
 |  |
@@ -40,5 +42,6 @@ explanation is given as well..
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0242-valid-anagram) |
 | [3894-traffic-signal-color](https://github.com/prashanththh-source/Leetcode-Track/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
