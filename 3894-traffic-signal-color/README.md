@@ -2,7 +2,7 @@
 
 <p>The signal follows these rules:</p>
 
-<ul>
+<ul> 
 	<li>If <code>timer == 0</code>, the signal is <code>&quot;Green&quot;</code></li>
 	<li>If <code>timer == 30</code>, the signal is <code>&quot;Orange&quot;</code></li>
 	<li>If <code>30 &lt; timer &lt;= 90</code>, the signal is <code>&quot;Red&quot;</code></li>
