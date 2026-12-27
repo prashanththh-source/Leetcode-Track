@@ -8,6 +8,7 @@ explanation is given as well..
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0069-sqrtx) |
+| [3894-traffic-signal-color](https://github.com/prashanththh-source/Leetcode-Track/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -35,4 +36,9 @@ explanation is given as well..
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/prashanththh-source/Leetcode-Track/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/prashanththh-source/Leetcode-Track/tree/master/3894-traffic-signal-color) |
+## String
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/prashanththh-source/Leetcode-Track/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
