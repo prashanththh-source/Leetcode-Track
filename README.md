@@ -7,6 +7,7 @@ explanation is given as well..
 ## Math and logic.
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0069-sqrtx) |
 | [3894-traffic-signal-color](https://github.com/prashanththh-source/Leetcode-Track/tree/master/3894-traffic-signal-color) |
 ## Binary Search
