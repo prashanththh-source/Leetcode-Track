@@ -23,6 +23,7 @@ explanation is given as well..
 | ------- |
 | [0217-contains-duplicate](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0217-contains-duplicate) |
 | [1480-running-sum-of-1d-array](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1480-running-sum-of-1d-array) |
+| [1672-richest-customer-wealth](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1672-richest-customer-wealth) |
 | [3842-toggle-light-bulbs](https://github.com/prashanththh-source/Leetcode-Track/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
@@ -50,4 +51,8 @@ explanation is given as well..
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1480-running-sum-of-1d-array) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
