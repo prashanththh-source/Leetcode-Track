@@ -22,6 +22,7 @@ explanation is given as well..
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0217-contains-duplicate) |
+| [1480-running-sum-of-1d-array](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1480-running-sum-of-1d-array) |
 | [3842-toggle-light-bulbs](https://github.com/prashanththh-source/Leetcode-Track/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
@@ -45,4 +46,8 @@ explanation is given as well..
 | ------- |
 | [0242-valid-anagram](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0242-valid-anagram) |
 | [3894-traffic-signal-color](https://github.com/prashanththh-source/Leetcode-Track/tree/master/3894-traffic-signal-color) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
