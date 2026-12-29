@@ -1,3 +1,12 @@
 class Solution:
     def getConcatenation(self, nums: list[int]) -> list[int]:
-        return nums*2
+        l=[]
+        for i in nums:
+            l.append(i)
+        for i in nums:
+            l.append(i)
+        return l
+            
+
+
+        
