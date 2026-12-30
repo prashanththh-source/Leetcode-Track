@@ -9,6 +9,7 @@ explanation is given as well..
 | ------- |
 | [0009-palindrome-number](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0069-sqrtx) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1512-number-of-good-pairs) |
 | [3894-traffic-signal-color](https://github.com/prashanththh-source/Leetcode-Track/tree/master/3894-traffic-signal-color) |
 ## Binary Search
@@ -23,6 +24,7 @@ explanation is given as well..
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0217-contains-duplicate) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1480-running-sum-of-1d-array](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1480-running-sum-of-1d-array) |
