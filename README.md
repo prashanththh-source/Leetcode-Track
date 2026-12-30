@@ -9,6 +9,7 @@ explanation is given as well..
 | ------- |
 | [0009-palindrome-number](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0069-sqrtx) |
+| [1512-number-of-good-pairs](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1512-number-of-good-pairs) |
 | [3894-traffic-signal-color](https://github.com/prashanththh-source/Leetcode-Track/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
@@ -24,6 +25,7 @@ explanation is given as well..
 | [0217-contains-duplicate](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0217-contains-duplicate) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1480-running-sum-of-1d-array](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1480-running-sum-of-1d-array) |
+| [1512-number-of-good-pairs](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1929-concatenation-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/prashanththh-source/Leetcode-Track/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -33,6 +35,7 @@ explanation is given as well..
 | ------- |
 | [0217-contains-duplicate](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0242-valid-anagram) |
+| [1512-number-of-good-pairs](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1512-number-of-good-pairs) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/prashanththh-source/Leetcode-Track/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/prashanththh-source/Leetcode-Track/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
@@ -64,5 +67,6 @@ explanation is given as well..
 ## Counting
 |  |
 | ------- |
+| [1512-number-of-good-pairs](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1512-number-of-good-pairs) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/prashanththh-source/Leetcode-Track/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
