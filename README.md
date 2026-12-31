@@ -25,6 +25,7 @@ explanation is given as well..
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0217-contains-duplicate) |
+| [0283-move-zeroes](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0283-move-zeroes) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -93,5 +94,6 @@ explanation is given as well..
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0125-valid-palindrome) |
+| [0283-move-zeroes](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
