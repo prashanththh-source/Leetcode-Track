@@ -78,4 +78,8 @@ explanation is given as well..
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
