@@ -10,6 +10,7 @@ explanation is given as well..
 | [0009-palindrome-number](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0069-sqrtx) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1486-xor-operation-in-an-array](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1486-xor-operation-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1512-number-of-good-pairs) |
 | [3894-traffic-signal-color](https://github.com/prashanththh-source/Leetcode-Track/tree/master/3894-traffic-signal-color) |
 ## Binary Search
@@ -82,4 +83,8 @@ explanation is given as well..
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1791-find-center-of-star-graph) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1486-xor-operation-in-an-array](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1486-xor-operation-in-an-array) |
 <!---LeetCode Topics End-->
