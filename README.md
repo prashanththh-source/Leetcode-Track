@@ -43,6 +43,7 @@ explanation is given as well..
 | [0242-valid-anagram](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0242-valid-anagram) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1512-number-of-good-pairs) |
+| [1796-second-largest-digit-in-a-string](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/prashanththh-source/Leetcode-Track/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/prashanththh-source/Leetcode-Track/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
@@ -64,6 +65,7 @@ explanation is given as well..
 | [0125-valid-palindrome](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/prashanththh-source/Leetcode-Track/tree/master/0344-reverse-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/prashanththh-source/Leetcode-Track/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/prashanththh-source/Leetcode-Track/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/prashanththh-source/Leetcode-Track/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
